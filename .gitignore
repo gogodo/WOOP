@@ -1,0 +1,19 @@
+# Claude Code local settings
+.claude/settings.local.json
+
+# Development artifacts (kept locally, not published)
+dev/
+
+# Personal session records
+WOOP方法.md
+woop-session-*.md
+
+# Test workspace outputs
+woop-workspace/
+
+# Binary skill package (generated from source)
+*.skill
+
+# OS files
+.DS_Store
+Thumbs.db
